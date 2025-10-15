@@ -26,7 +26,7 @@ You'll need Python 3 and pip installed.
 1.  **Clone the repository:**
     ```bash
     git clone https://github.com/sherrytelli/counting-cars-YOLO.git
-    cd your-repository-name
+    cd counting-cars-YOLO
     ```
 
 2.  **Create and activate a virtual environment:**
